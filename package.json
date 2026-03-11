@@ -1,0 +1,14 @@
+{
+  "name": "sinocheck",
+  "version": "0.1.0",
+  "description": "China Company Intelligence MCP - Search and verify Chinese companies for KYB, due diligence, and compliance",
+  "keywords": ["china", "company", "kyb", "due-diligence", "compliance", "business-registry"],
+  "author": "SinoCheck",
+  "license": "MIT",
+  "mcp": {
+    "server": {
+      "command": "python3",
+      "args": ["server.py"]
+    }
+  }
+}
